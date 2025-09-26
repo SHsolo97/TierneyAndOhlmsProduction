@@ -1,0 +1,39 @@
+Changes:
+invert colors in navbar and make logo bigger. done.
+3 metric in hero section to be removed in home page. done.
+Do all internal linking. done.
+Wide logo. done.
+
+Google sheet + email notification. done.
+
+Remove case studies. done.
+Remove all resources section. done.
+
+
+Supporting professionals to be replaced with something or removed. done.
+Remove or replace our impact sections. done.
+Testimonials to be replaced.
+
+
+TODO:
+    Remove non profit from clients.
+    Contact placeholders to be replaced.
+    Partner placeholders to be replaced.
+    Google forms to be set up from nihal account.
+    Get the internal SEO keywords and optimise the entire site optimising for SERP.
+    Upload to github and host on vercel.
+
+Certifications to be added later.
+
+
+
+To be collected:
+Google sheet + emails to be collected.
+Partner details will be sent.
+All contact us placeholders.
+
+
+
+
+
+Invoice : $1500
